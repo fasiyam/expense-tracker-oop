@@ -10,7 +10,7 @@ When you run `main.py`, a simple text menu appears in your terminal:
 
 ### Class Structure Diagram
 
-![Class diagram](Pasted image 20261218231731.png)
+![Class diagram](/class_diagram.png)
 
 
 ### What Goes Inside Each Class
